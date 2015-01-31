@@ -8,7 +8,7 @@ To that end I'm building a list of things developers of my ilk should know and t
 
 ### Frameworks
 
-1. JavaScript
+1. [JavaScript](JavaScript)
 1. AngularJS
 1. Bootstrap
 

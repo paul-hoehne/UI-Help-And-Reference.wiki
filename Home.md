@@ -11,6 +11,7 @@ To that end I'm building a list of things developers of my ilk should know and t
 1. [JavaScript](JavaScript)
 1. AngularJS
 1. Bootstrap
+1. Bower
 
 ### Resources
 
